@@ -1,10 +1,16 @@
-# Sistema de Gestión de Facturas (SGF)
+# 🧾 Sistema de Gestión de Facturas (SGF)
 
-Sistema web para digitalizar y automatizar el procesamiento de facturas en PYMEs. Incluye autenticación con JWT, control de acceso por roles (RBAC), extracción automática de datos desde documentos mediante OCR y un dashboard financiero en tiempo real.
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat&logo=docker&logoColor=white)
+
+> Sistema web para digitalizar y automatizar el procesamiento de facturas en PYMEs. Incluye autenticación JWT, control de acceso por roles (RBAC), extracción automática de datos por OCR y dashboard financiero en tiempo real.
 
 ---
 
-## Equipo
+## 👥 Equipo
 
 | Nombre | Rol |
 |--------|-----|
@@ -15,7 +21,7 @@ Sistema web para digitalizar y automatizar el procesamiento de facturas en PYMEs
 
 ---
 
-## Estado actual del proyecto
+## 📊 Estado actual del proyecto
 
 | Módulo | Estado |
 |--------|--------|
@@ -30,20 +36,22 @@ Sistema web para digitalizar y automatizar el procesamiento de facturas en PYMEs
 
 ---
 
-## Páginas del wiki
+## 🗂️ Páginas del wiki
 
-- [[Instalación y configuración]]
-- [[Arquitectura del sistema]]
-- [[Modelo de base de datos]]
-- [[Control de acceso (RBAC)]]
-- [[Referencia de la API]]
-- [[Pruebas]]
-- [[Guía de contribución]]
-- [[Manual de usuario]]
+| Página | Descripción |
+|--------|-------------|
+| [[Instalación y configuración]] | Cómo levantar el proyecto desde cero |
+| [[Arquitectura del sistema]] | Diagrama y decisiones técnicas |
+| [[Modelo de base de datos]] | Tablas, campos y relaciones |
+| [[Control de acceso (RBAC)]] | Roles y permisos del sistema |
+| [[Referencia de la API]] | Endpoints disponibles |
+| [[Pruebas]] | Cómo correr los tests |
+| [[Guía de contribución]] | Flujo de trabajo del equipo |
+| [[Manual de usuario]] | Cómo usar el sistema |
 
 ---
 
-## Stack tecnológico
+## 🛠️ Stack tecnológico
 
 | Capa | Tecnologías |
 |------|-------------|
