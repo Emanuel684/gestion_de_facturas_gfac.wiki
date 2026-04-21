@@ -27,12 +27,13 @@
 |--------|--------|
 | Arquitectura | ✅ Completado |
 | Base de datos | ✅ Completado |
-| Backend básico | 🔄 En progreso |
-| Frontend básico | 🔄 En progreso |
-| Login y RBAC | 🔄 En progreso |
-| OCR y lectura de facturas | 🔄 En progreso |
-| Notificaciones | 🔄 En progreso |
-| Despliegue | 🔄 En progreso |
+| Backend | ✅ Completado |
+| Frontend | ✅ Completado |
+| Login y RBAC | ✅ Completado |
+| OCR y carga de documentos | ✅ Completado |
+| Notificaciones | ✅ Completado |
+| Despliegue | ✅ Completado |
+| Plan de pruebas | 🔄 En progreso |
 
 ---
 
