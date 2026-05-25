@@ -33,7 +33,7 @@
 | OCR y carga de documentos | ✅ Completado |
 | Notificaciones | ✅ Completado |
 | Despliegue | ✅ Completado |
-| Plan de pruebas | 🔄 En progreso |
+| Plan de pruebas | ✅ Completado |
 
 ---
 
